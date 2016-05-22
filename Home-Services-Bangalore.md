@@ -1,6 +1,6 @@
 Welcome to the bro4u wiki!
 
-Bro4u is a marketplace for home and professional services. Bro4u offers 50+ Doorstep home services online. Bro3u was launched with a vision to eliminate hassles of finding relevant services at the inconvenient time. 
+Bro4u is a marketplace for home and professional services. Bro4u offers 50+ Doorstep home services online. Bro4u was launched in February 2015 with a vision to eliminate hassles of finding relevant services at the inconvenient time. 
 
 Our Services include:
 Repair and Maintenance
