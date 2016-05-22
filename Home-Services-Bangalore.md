@@ -28,7 +28,7 @@ such as Passport Agents, Pan card consultants, notary and agreements, driving li
  
 
 Fitness Services
-**[Physiotherapy at home](https://bro4u.com/physiotherapy-treatment-bangalore) bangalore**
+**[Physiotherapy at home](https://bro4u.com/physiotherapy-treatment-bangalore)**
 **[Yoga at home](https://bro4u.com/yoga-meditation-classes-bangalore)**
 **[Fitness Trainers at home](https://bro4u.com/personal-fitness-trainers-bangalore)**
 
